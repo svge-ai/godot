@@ -2,7 +2,7 @@
 
 This repository is a fork of [godotengine/godot](https://github.com/godotengine/godot). It has two long-lived branches:
 
-- `master` mirrors upstream's `master` untouched. It carries no commit of ours and is only ever fast-forwarded from godotengine/godot, by `.github/workflows/svge-sync-upstream-main.yml` (daily, or by hand).
+- `master` mirrors upstream's `master` untouched. It carries no commit of ours and is only ever fast-forwarded from godotengine/godot, by `.github/workflows/svge-sync-upstream-main.yml` (daily, or by hand). Upstream's workflows are disabled on this fork; only the sync runs.
 - `svge-main`, the default branch, is the tag `4.7.2-stable` plus the commits below. Builds that use this fork pin a commit on `svge-main`.
 
 ## What `svge-main` carries
